@@ -1,0 +1,6 @@
+{
+  "name": "CareerPilot AI",
+  "description": "An all-in-one career guidance platform that helps students and job seekers discover career paths, improve resumes, prepare for interviews, and find relevant jobs through AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
